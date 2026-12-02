@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.4.9] - 2026-12-02
 
 - A reply on your review thread waits on you. On someone else's open PR you reviewed, an inline
   comment posted after yours in the same thread now counts as naming you: `explain` counts it,
